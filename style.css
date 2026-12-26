@@ -7,3 +7,5 @@ p,li{margin:6px 0}.muted{color:var(--muted);font-size:14px}a{color:var(--accent)
 nav{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px;font-size:14px}
 section{border-top:1px solid color-mix(in srgb,var(--fg) 12%,transparent);margin-top:36px;padding-top:8px}
 img.icon{width:84px;height:84px;border-radius:19px}
+.ko-name{font-weight:500;color:var(--muted)}
+.store{display:inline-block;margin:12px 0 4px;padding:11px 18px;border-radius:12px;background:var(--accent);color:var(--bg);font-size:16px;font-weight:600;text-decoration:none}
